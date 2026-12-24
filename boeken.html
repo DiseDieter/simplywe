@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="nl-BE" data-anders="gsm/boek.html">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="js/wissel.js"></script>
+<title>Coverband boeken in Geraardsbergen | Simply We</title>
+<meta name="description" content="Boek coverband Simply We voor je kermis, dorpsfeest of privéfeest. Je ziet meteen de prijs, van € 300 tot € 600, en vraagt je datum aan.">
+<meta name="theme-color" content="#17132b">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_BE">
+<meta property="og:title" content="Coverband boeken in Geraardsbergen | Simply We">
+<meta property="og:description" content="Boek coverband Simply We voor je kermis, dorpsfeest of privéfeest. Je ziet meteen de prijs, van € 300 tot € 600, en vraagt je datum aan.">
+<link rel="canonical" href="https://disedieter.github.io/simplywe/boeken.html">
+<link rel="alternate" media="only screen and (max-width: 640px)" href="https://disedieter.github.io/simplywe/gsm/boek.html">
+<meta property="og:url" content="https://disedieter.github.io/simplywe/boeken.html">
+<meta property="og:site_name" content="Simply We">
+<meta property="og:image" content="https://disedieter.github.io/simplywe/media/delen.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Simply We op het podium, voor een groot scherm met het logo van de band">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="media/beeldmerk.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="media/icoon-180.png">
+<link rel="preload" href="fonts/atkinson-hyperlegible-next-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/stijl.css">
+</head>
+<body class="boekpagina">
+<a class="naar-inhoud" href="#inhoud">Naar de inhoud</a>
+<header class="kop vast blijft">
+  <div class="wrap">
+    <a class="kop-logo" href="index.html" aria-label="Simply We, naar het begin"><svg viewBox="15 20 507 523" aria-hidden="true"><path fill="currentColor" d="M244 38 V218 H207 V82 A190 208 0 0 0 79 215 L244 325 V525 A226 244 0 0 1 42 348 H79 A190 208 0 0 0 207 480 V349 L35 237 A226 244 0 0 1 244 38 Z M273 38 H309 V478 A190 208 0 0 0 357 455 V59 A226 244 0 0 1 393 82 V425 A190 208 0 0 0 422 167 L442 147 H487 V181 H470 A226 244 0 0 1 273 525Z"/></svg><span>Simply We</span></a>
+    <button class="menuknop" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Hoofdmenu">
+      <a href="index.html#optredens">Optredens</a>
+      <a href="index.html#band">De band</a>
+      <a href="index.html#geschiedenis">Geschiedenis</a>
+      <a href="index.html#repertoire">Repertoire</a>
+      <a class="knop knop-klein" href="boeken.html" aria-current="page">Boek ons</a>
+    </nav>
+  </div>
+</header>
+<main id="inhoud">
+  <section class="boek-kop">
+    <div class="wrap">
+      <h1>Boek ons</h1>
+      <p class="groot">Kies wat je nodig hebt en je ziet meteen wat onze coverband kost. Vul daarna je datum in, dan laten we weten of we vrij zijn.</p>
+    </div>
+  </section>
+  <section class="boek-inhoud">
+    <div class="wrap">
+      <form id="aanvraag" novalidate>
+        <h2>De prijs</h2>
+        <div class="prijs">
+          <div>
+            <fieldset><legend>Hoelang spelen we?</legend>
+              <label><input type="radio" name="duur" value="2" checked><span>2 uur, met pauze</span></label>
+              <label><input type="radio" name="duur" value="1"><span>1 uur</span></label></fieldset>
+            <fieldset><legend>Is er al een geluidsinstallatie?</legend>
+              <label><input type="radio" name="pa" value="nee" checked><span>Nee, breng die mee</span></label>
+              <label><input type="radio" name="pa" value="ja"><span>Ja, die is er</span></label></fieldset>
+          </div>
+          <output for="aanvraag" id="prijs" aria-live="polite"><strong>€&nbsp;600</strong><span>2 uur met pauze, met onze eigen geluidsinstallatie</span></output>
+        </div>
+        <noscript><p>2 uur met pauze: €&nbsp;600 met onze geluidsinstallatie, €&nbsp;350 als er al een is. 1 uur: €&nbsp;400 of €&nbsp;300. Bel of mail ons om te boeken.</p></noscript>
+        <h2>Je aanvraag</h2>
+        <div class="velden">
+          <div class="veld"><label for="naam">Je naam</label><input id="naam" name="naam" type="text" required autocomplete="name" aria-describedby="naam-fout"><p class="fout" id="naam-fout"></p></div>
+          <div class="veld"><label for="email">Je e-mailadres</label><input id="email" name="email" type="email" required autocomplete="email" aria-describedby="email-fout"><p class="fout" id="email-fout"></p></div>
+          <div class="veld"><label for="telefoon">Je telefoonnummer <span>(mag je leeg laten)</span></label><input id="telefoon" name="telefoon" type="tel" autocomplete="tel" aria-describedby="telefoon-fout"><p class="fout" id="telefoon-fout"></p></div>
+          <div class="veld"><label for="datum">Datum van het feest</label><input id="datum" name="datum" type="date" required aria-describedby="datum-fout"><p class="fout" id="datum-fout"></p></div>
+          <div class="veld"><label for="plaats">Waar is het?</label><input id="plaats" name="plaats" type="text" required aria-describedby="plaats-fout"><p class="fout" id="plaats-fout"></p></div>
+          <div class="veld"><label for="feest">Wat voor feest is het? <span>(mag je leeg laten)</span></label><input id="feest" name="feest" type="text" aria-describedby="feest-fout"><p class="fout" id="feest-fout"></p></div>
+          <div class="veld breed"><label for="bericht">Wil je nog iets kwijt? <span>(mag je leeg laten)</span></label><textarea id="bericht" name="bericht" rows="4"></textarea></div>
+        </div>
+        <button class="knop knop-groot" type="submit">Open aanvraag in e-mail</button>
+        <p class="hulp">Je mailprogramma opent met alles al ingevuld. Jij hoeft enkel nog op verzenden te klikken.</p>
+        <div class="klaar" hidden tabindex="-1">
+          <h3>Je aanvraag staat klaar</h3>
+          <p>Verstuur ze vanuit je mailprogramma. Ging er niets open? Kopieer dan de tekst en mail die naar <a href="mailto:segersmarc7@gmail.com">segersmarc7@gmail.com</a>.</p>
+          <pre></pre>
+          <button class="knop knop-donker" type="button">Kopieer de tekst</button><span role="status"></span>
+        </div>
+      </form>
+      <aside>
+        <h2>Liever bellen?</h2>
+        <p><strong>Marc Segers</strong><a href="tel:+32486690117">0486 69 01 17</a><a href="mailto:segersmarc7@gmail.com">segersmarc7@gmail.com</a></p>
+        <p><strong>Marc Geerts</strong><a href="tel:+32479699831">0479 69 98 31</a><a href="mailto:marc.geerts3@telenet.be">marc.geerts3@telenet.be</a></p>
+        <h2>Dit regel jij</h2>
+        <ul>
+          <li>Een podium van minstens 7 op 3 meter</li>
+          <li>Parking voor 4 wagens, dicht bij het podium</li>
+          <li>Een ruimte om ons om te kleden</li>
+          <li>Een droge plek voor band en materiaal als het regent</li>
+          <li>Drank en een kleine maaltijd voor de band</li>
+          <li>De auteursrechten (Unisono) en, als het nodig is, de afwijking op de geluidsnorm</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+</main>
+<footer class="voet">
+  <div class="wrap">
+    <p class="voet-naam">Simply We<span>musical memories come alive</span></p>
+    <address>
+      <p><strong>Marc Segers</strong><a href="tel:+32486690117">0486 69 01 17</a><a href="mailto:segersmarc7@gmail.com">segersmarc7@gmail.com</a></p>
+      <p><strong>Marc Geerts</strong><a href="tel:+32479699831">0479 69 98 31</a><a href="mailto:marc.geerts3@telenet.be">marc.geerts3@telenet.be</a></p>
+    </address>
+    <p class="voet-klein">Foto's van Feest in het Park: Stad Geraardsbergen</p>
+  </div>
+</footer>
+<script src="js/site.js" defer></script>
+<script src="js/boeken.js" defer></script>
+</body>
+</html>
