@@ -242,6 +242,8 @@ aside li::before { content: ""; position: absolute; left: 0; top: .68em; width: 
 .voet-naam { font-size: 1.8rem; font-weight: 800; line-height: 1.3; }
 .voet-naam span { display: block; font-size: 1.05rem; font-weight: 400; color: var(--wolk); }
 .voet address { display: flex; flex-wrap: wrap; gap: 1.6rem 3.5rem; font-style: normal; }
+.facebook { display: inline-flex; align-items: center; gap: .6rem; min-height: 2.75rem; margin-top: .8rem; }
+.facebook svg { width: 1.8rem; height: 1.8rem; flex: none; }
 .voet-klein { width: 100%; color: var(--wolk); font-size: .95rem; }
 
 /* Fotokijker */
