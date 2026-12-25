@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://disedieter.github.io/simplywe/sitemap.xml
+Sitemap: https://simplyweband.be/sitemap.xml
