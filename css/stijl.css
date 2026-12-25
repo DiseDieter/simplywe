@@ -55,12 +55,12 @@ a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: .08e
 .kop nav a:not(.knop):hover { text-decoration-color: currentColor; }
 .menuknop { display: none; }
 /* op de hero staan de knoppen in het midden; komt het logo erbij, dan schuiven ze naar rechts */
-@media (min-width: 52.01rem) {
+@media (min-width: 44.01rem) {
   .kop .wrap { container-type: inline-size; }
   .kop nav { transition: translate .4s var(--uit); }
   .kop:not(.vast) nav { translate: calc(50% - 50cqi); }
 }
-@media (max-width: 52rem) {
+@media (max-width: 44rem) {
   .menuknop { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 1.1rem; border: 2px solid currentColor; border-radius: 2px; background: none; color: inherit; font: inherit; font-weight: 700; cursor: pointer; }
   .kop nav { display: none; position: absolute; top: 100%; left: calc(-1 * var(--goot)); right: calc(-1 * var(--goot)); flex-direction: column; align-items: stretch; gap: 0; padding: .5rem var(--goot) 1.6rem; background: var(--wit); color: var(--nacht); box-shadow: 0 1px 0 var(--wolk); }
   .kop.open { background: var(--wit); color: var(--nacht); }
@@ -80,7 +80,7 @@ a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: .08e
 .pauze svg { width: 1.4rem; fill: currentColor; }
 .pauze .i-speel, .pauze.stil .i-pauze { display: none; }
 .pauze.stil .i-speel { display: inline; }
-@media (max-width: 52rem) { .pauze { position: static; margin: 1rem 0 0 -.4rem; } }
+@media (max-width: 44rem) { .pauze { position: static; margin: 1rem 0 0 -.4rem; } }
 
 /* Wie we zijn */
 .over { padding-block: var(--blok) 0; }
@@ -104,7 +104,7 @@ figcaption { margin-top: .8rem; color: var(--tekst-zacht); font-size: 1rem; }
   .tegel:hover img { transform: scale(1.025); }
   .tegel:hover strong { text-decoration-color: var(--blauw); }
 }
-@media (min-width: 52rem) {
+@media (min-width: 44.01rem) {
   .tegel-park { grid-column: span 8; }
   .tegel-bar { grid-column: span 4; }
   .tegel-stad, .tegel-laureins { grid-column: span 6; }
@@ -123,8 +123,10 @@ figcaption { margin-top: .8rem; color: var(--tekst-zacht); font-size: 1rem; }
 .leden li > span { color: var(--tekst-zacht); }
 .leden-kop p { margin-top: .9rem; }
 .leden { grid-template-columns: 1fr 1fr; }
+#band { scroll-margin-top: 1.5rem; }
 .leden-kop { grid-column: 1 / -1; }
-@media (min-width: 60rem) { .leden { grid-template-columns: repeat(4, 1fr); } .leden-kop { grid-column: auto; } }
+@media (min-width: 44.01rem) { .leden { grid-template-columns: repeat(3, 1fr); } .leden-kop { grid-column: span 2; align-self: center; } }
+@media (min-width: 60rem) { .leden { grid-template-columns: repeat(4, 1fr); } .leden-kop { grid-column: auto; align-self: auto; } }
 
 /* Geschiedenis: een rij concertaffiches */
 .geschiedenis { padding-block: clamp(3.2rem, 6vw, 4.2rem); background: var(--wolk-licht); }
@@ -164,7 +166,7 @@ figcaption { margin-top: .8rem; color: var(--tekst-zacht); font-size: 1rem; }
 .affiche-foto .affiche-tekst { flex: 1; }
 .affiche-breed { flex-basis: min(86vw, 36rem); }
 .affiche img[src*="park-8"] { object-position: 50% 80%; }
-@media (max-width: 52rem) { .bladeren [data-blader] { display: none; } .jaarkiezer { align-items: flex-start; gap: .6rem; } .jaarkiezer nav { gap: .2rem; margin-left: -.45rem; } .jaarkiezer a { padding: 0 .45rem; } .tegel-bar .tegel-beeld { aspect-ratio: 14 / 15; } .affiche { min-height: 32rem; padding: 1.4rem; } .affiche-foto .affiche-beeld { height: 16rem; margin: -1.4rem -1.4rem 0; } .affiche-beeld svg { max-height: 14rem; } .namen b { font-size: 3.8rem; } }
+@media (max-width: 44rem) { .bladeren [data-blader] { display: none; } .jaarkiezer { align-items: flex-start; gap: .6rem; } .jaarkiezer nav { gap: .2rem; margin-left: -.45rem; } .jaarkiezer a { padding: 0 .45rem; } .tegel-bar .tegel-beeld { aspect-ratio: 14 / 15; } .affiche { min-height: 32rem; padding: 1.4rem; } .affiche-foto .affiche-beeld { height: 16rem; margin: -1.4rem -1.4rem 0; } .affiche-beeld svg { max-height: 14rem; } .namen b { font-size: 3.8rem; } }
 
 /* Repertoire */
 .repertoire { padding-block: var(--blok); background: var(--wolk); }
@@ -261,6 +263,18 @@ html:has(.kijker[open]) { overflow: hidden; }
 .pijl { position: absolute; top: 50%; }
 .vorige { left: .6rem; } .volgende { right: .6rem; }
 @media (hover: hover) { .kijker button:not(:disabled):hover { background: var(--blauw); } }
+
+/* Tablet rechtop: het volledige menu en de jaren passen op één regel */
+@media (min-width: 44.01rem) and (max-width: 60rem) {
+  .kop-logo span { display: none; }
+  .kop nav { gap: 1.05rem; }
+  .jaarkiezer { gap: .6rem; }
+  .jaarkiezer nav { flex-wrap: nowrap; gap: .1rem; margin-left: -.5rem; }
+  .jaarkiezer a { padding: 0 clamp(.25rem, 2.6vw - .8rem, .6rem); }
+  .bladeren { gap: .35rem; }
+  .bladeren button { width: 2.75rem; height: 2.75rem; }
+  .tegel-tekst span { width: 100%; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
