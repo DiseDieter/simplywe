@@ -53,9 +53,14 @@ a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: .08e
 .kop nav { display: flex; align-items: center; gap: clamp(1rem, 2.4vw, 2.2rem); }
 .kop nav a:not(.knop) { padding-block: .7rem; font-weight: 600; text-decoration-color: transparent; transition: text-decoration-color .18s ease; }
 .kop nav a:not(.knop):hover { text-decoration-color: currentColor; }
+.kop-fb { display: flex; align-items: center; gap: .6rem; min-height: 2.75rem; }
+.kop-fb svg { width: 1.5rem; height: 1.5rem; flex: none; }
 .menuknop { display: none; }
 /* op de hero staan de knoppen in het midden; komt het logo erbij, dan schuiven ze naar rechts */
 @media (min-width: 44.01rem) {
+  .kop-fb { justify-content: center; min-width: 2.75rem; margin-inline: -.6rem; transition: opacity .18s ease; }
+  .kop-fb:hover { opacity: .7; }
+  .kop-fb span { display: none; }
   .kop .wrap { container-type: inline-size; }
   .kop nav { transition: translate .4s var(--uit); }
   .kop:not(.vast) nav { translate: calc(50% - 50cqi); }
@@ -277,6 +282,9 @@ html:has(.kijker[open]) { overflow: hidden; }
   .bladeren button { width: 2.75rem; height: 2.75rem; }
   .tegel-tekst span { width: 100%; }
 }
+
+/* te smal voor het icoon naast het menu; het staat ook in de voet */
+@media (min-width: 44.01rem) and (max-width: 50rem) { .kop-fb { display: none; } }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
